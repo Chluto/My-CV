@@ -339,7 +339,7 @@ footer{padding:30px 0 44px;color:var(--muted);font-size:12px;font-family:var(--f
       <div class="block b2 reveal d1">
         <span class="b-tag">Open Source</span>
         <h4>开源与课题</h4>
-        <p>Meridian · AxioMetric 开源 Agent 项目 · SCI 一作 × 2 · EI × 4 · 专利 × 2 在审</p>
+        <p>Meridian · AxioMetric 开源 Agent 项目 · SCI × 2 · EI × 4 · 专利 × 2 在审</p>
       </div>
       <div class="block b3 reveal d2">
         <span class="b-tag">Leadership</span>
@@ -368,10 +368,11 @@ footer{padding:30px 0 44px;color:var(--muted);font-size:12px;font-family:var(--f
       <div class="award glass reveal"><span class="a-level lv2">省部级</span><div class="a-name">互联网+创新创业大赛 · 四川省铜奖</div><span class="a-tag">COMPETITION</span></div>
       <div class="award glass reveal d1"><span class="a-level lv2">省部级</span><div class="a-name">嵌入式芯片与系统设计竞赛 · 西南赛区三等奖</div><span class="a-tag">COMPETITION</span></div>
       <div class="award glass reveal d2"><span class="a-level lv2">省部级</span><div class="a-name">华为 ICT 大赛 · 四川省三等奖</div><span class="a-tag">COMPETITION</span></div>
-      <div class="award glass reveal d3"><span class="a-level lv3">校级</span><div class="a-name">国家励志奖学金 · 校级甲等奖学金</div><span class="a-tag">SCHOLARSHIP</span></div>
-      <div class="award glass reveal"><span class="a-level lv3">校级</span><div class="a-name">校级优秀共青团干部（连续 3 年）</div><span class="a-tag">HONOR</span></div>
-      <div class="award glass reveal d1"><span class="a-level lv4">省级</span><div class="a-name">四川省大学生综合素质 A 级证书</div><span class="a-tag">CERTIFICATE</span></div>
-      <div class="award glass reveal d2"><span class="a-level lv3">校级</span><div class="a-name">2024 年度青春榜样（全校前 0.01%）</div><span class="a-tag">HONOR</span></div>
+      <div class="award glass reveal"><span class="a-level lv1">国家级</span><div class="a-name">国家励志奖学金</div><span class="a-tag">SCHOLARSHIP</span></div>
+      <div class="award glass reveal d1"><span class="a-level lv3">校级</span><div class="a-name">校级甲等奖学金</div><span class="a-tag">SCHOLARSHIP</span></div>
+      <div class="award glass reveal d2"><span class="a-level lv3">校级</span><div class="a-name">校级优秀共青团干部（连续 3 年）</div><span class="a-tag">HONOR</span></div>
+      <div class="award glass reveal d3"><span class="a-level lv4">省级</span><div class="a-name">四川省大学生综合素质 A 级证书</div><span class="a-tag">CERTIFICATE</span></div>
+      <div class="award glass reveal"><span class="a-level lv3">校级</span><div class="a-name">2024 年度青春榜样（全校前 0.01%）</div><span class="a-tag">HONOR</span></div>
     </div>
 
     <!-- 部分证书（无缝循环滚动） -->
@@ -419,7 +420,7 @@ footer{padding:30px 0 44px;color:var(--muted);font-size:12px;font-family:var(--f
         <span class="w-tag">Agent · 行业研究</span>
         <h3>Meridian — 中文行业研究报告 Agent</h3>
         <div class="w-tech">LangGraph · DeepSeek · RAG · FastAPI</div>
-        <p>LangGraph 多智能体深度研究链路（规划 → 并行研究 → 事实核查回环 → 发布），修复上游图缺陷 3 处；博查中文检索 + 本地文档 RAG；中文学术报告类型，双主线降级保障可用性。</p>
+        <p>架构上采用 LangGraph 构建多智能体编排：由初始检索、章节规划、并行深度研究、事实核查回环与多格式发布等节点构成完整链路，各智能体职责分离、协作推进，并修复了上游图结构的 3 处缺陷，使整图可编译运行。核心能力上，面向中文语境设计了博查中文检索与本地文档 RAG 双层知识获取机制，新增中文学术报告类型，并以双主线降级保障任何情况下都能交付报告。</p>
         <a class="w-link" href="https://github.com/Chluto/Meridian" target="_blank" rel="noopener">GitHub 仓库 →</a>
       </div>
       <div class="work glass g2 tilt reveal d1" data-spot>
@@ -427,7 +428,7 @@ footer{padding:30px 0 44px;color:var(--muted);font-size:12px;font-family:var(--f
         <span class="w-tag">Agent · 金融投研</span>
         <h3>AxioMetric — 中文 A 股投研 Agent</h3>
         <div class="w-tech">akshare · LangGraph · 数值确定性</div>
-        <p>A 股数据全链路闭环；LangGraph 六角色流水线（数据→分析→估值→综合→校验回环→报告）；估值全部确定性计算、LLM 仅负责叙事，结果可复算。</p>
+        <p>架构上采用分层设计：数据层以 akshare 完成 A 股三张报表、估值指标、行情与新闻的数据闭环，编排层以 LangGraph 构建六角色流水线，依次完成数据装配、财务分析、多方法估值、章节综合、数值校验与报告渲染。核心能力是数值确定性——估值结果全部由确定性计算得出、LLM 仅负责叙事，保证结果可复算、可审计。</p>
         <a class="w-link" href="https://github.com/Chluto/AxioMetric" target="_blank" rel="noopener">GitHub 仓库 →</a>
       </div>
       <div class="work glass g3 tilt reveal" data-spot>
@@ -536,7 +537,7 @@ footer{padding:30px 0 44px;color:var(--muted);font-size:12px;font-family:var(--f
 <footer>
   <div class="foot-inner">
     <span>© 2026 杨杰超 · 保留所有权利</span>
-    <span>背景画作：莫奈 · 梵高 · 蒙德里安 · 康定斯基 · 修拉 · 达芬奇（公共领域）</span>
+    <span>背景画作：莫奈 · 梵高 · 蒙德里安 · 康定斯基 · 修拉（公共领域）</span>
     <span>Three.js · Built with academic precision</span>
   </div>
 </footer>
